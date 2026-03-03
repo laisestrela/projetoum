@@ -1,6 +1,6 @@
 # 📊 Portal de Calculadoras Online
 
-Projeto desenvolvido com HTML, CSS e JavaScript puro com o objetivo de criar um portal de calculadoras organizadas por categorias.
+Projeto desenvolvido com HTML, CSS e JavaScript com o objetivo de criar um portal de calculadoras organizadas por categorias.
 
 Este projeto faz parte do meu portfólio de desenvolvimento web.
 

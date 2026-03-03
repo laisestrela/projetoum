@@ -14,10 +14,12 @@ body {
 header {
     padding: 2rem;
     background-color: #331F19;
+    color: #F4F0EA;
     text-align: center;
 }
 
 main {
+    background-color: #F4F0EA;
     padding: 2rem;
     display: flex;
     flex-direction: row;
@@ -49,7 +51,7 @@ h1, h2, h3 {
     display: inline-block;
     margin-top: 15px;
     padding: 8px 15px;
-    background: #222;
+    background: #798252;
     color: white;
     text-decoration: none;
     border-radius: 5px;
